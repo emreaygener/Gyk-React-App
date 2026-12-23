@@ -14,7 +14,6 @@ export default function Main() {
       <Routes>
         <Route path="/" element={<Homepage />} />
         <Route path="/home" element={<Homepage />} />
-        <Route path="/Gyk-React-App" element={<Homepage />} />
         <Route path="/about/*" element={<About />} />
         <Route path="/crew" element={<Crew />} />
         <Route path="/services" element={<ServicesPosts />} />

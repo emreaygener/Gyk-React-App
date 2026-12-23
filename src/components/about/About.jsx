@@ -34,10 +34,10 @@ export default function About() {
   return (
     <>
       <nav id="about-nav">
-        <NavLink to="vision" onClick={() => setActive(false)}>
+        <NavLink to="/about/vision" onClick={() => setActive(false)}>
           <h4 className={!active ? "active-nav" : ""}>Vision</h4>
         </NavLink>
-        <NavLink to="mission" onClick={() => setActive(true)}>
+        <NavLink to="/about/mission" onClick={() => setActive(true)}>
           <h4 className={active ? "active-nav" : ""}>Mission</h4>
         </NavLink>
       </nav>
